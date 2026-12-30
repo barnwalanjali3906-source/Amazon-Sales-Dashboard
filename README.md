@@ -27,6 +27,16 @@ Dashboard Interaction
 - Insights & Conclusion: Identify key business trends, top-performing categories, sales channels, and regions to support better decision-making.
 
 ## Dashboard
-<img width="1267" height="685" alt="Amazon Sales Dashboard" src="https://github.com/user-attachments/assets/806cbedc-0140-43ee-909a-f7d02b74f5ba" />
+<img width="1276" height="687" alt="Amazon Sales Dashboard  " src="https://github.com/user-attachments/assets/87bb0128-74fd-40b0-8855-06e40fbfb3b5" />
+
+## Project Insight
+- Total revenue generated was $368,532, with a total profit of $169,409 and a gross profit margin of 45.97%.
+- July recorded the highest revenue and gross profit compared to other months.
+- The United Kingdom was the highest revenue-generating country.
+- The Online Store contributed the largest share of revenue at 41%.
+- Southern Europe led regional performance with a 34% revenue contribution, followed by Western Europe at 32%.
+
+## Final Conclusion:
+The Amazon Sales Analysis Dashboard provides a clear overview of sales performance, revenue, and profitability across different countries, regions, and sales channels. It helps identify top-performing markets, analyze sales trends, and understand business growth opportunities. Overall, the project demonstrates how data visualization can transform sales data into meaningful insights for better business decision-making.
 
 
